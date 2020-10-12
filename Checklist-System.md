@@ -77,7 +77,9 @@ The `EventID="SET_STARTER1_HELD"` I believe is linked to a animation??? The code
 
 Finally to highlight an instrument you use
 
-* <Instrument Id="HTML:AS1000_PFD:Display" />
+* `<Instrument Id="HTML:AS1000_PFD:Display" />`
+
+Is it worth us making a WIKI page for the instrument ID's???
 
 ---
 **To Do**
