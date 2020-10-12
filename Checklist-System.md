@@ -33,7 +33,7 @@ The text in the checklist is set with: `<CheckpointDesc SubjectTT="Parking Brake
 
 The checklist system uses test's to check each option. 
 
-Each `<Test>` must have a `<TestValue>` and the a series of `<Operator OpType="">` for the system to check against. You can sequence test's in a checklist action using `<Sequence SeqType="">`; SeqTypes can be `'Ordered'`, `'Unordered'` or in `'Parallel'`.
+Each `<Test>` must have a `<TestValue>` and a series of `<Operator OpType="">` for the system to check against. You can sequence test's in a checklist action using `<Sequence SeqType="">`; SeqTypes can be `'Ordered'`, `'Unordered'` or in `'Parallel'`.
 
 The `<Operator OpType="">` can be:
 * GREATER
@@ -56,6 +56,22 @@ You can also use some logical operators to check the SimVars and also check XMLV
 
 * `<Val Code="(L:XMLVAR_BUS1_VOLT_INDICATED, volts) (A:ELECTRICAL BATTERY BUS VOLTAGE:2, volts) 21.0 &gt; and" />`
 * So this is XMLVAR_BUS1_VOLT_INDICATED >= (Greaterthan and equal to) ELECTRICAL BATTERY BUS VOLTAGE:2 
+
+You can get the system to check or automatically complete the item with
+
+* `<Action Copilot="True" Condition="TestValueFalse" SpecialAction="WaitUntilTestValueValidated" />`
+
+The condition can be either TestValueFalse or TestValueTrue.
+
+The SpecialAction is set as:
+
+* WaitUntilTestValueValidated
+* WaitForUserToDoIt
+* WaitForDuration with value="x"
+
+There is also `Once="true"`, and `EventID="SET_STARTER1_HELD"` `EventParam="1"` & `Code="1 (&gt;L:XMLVAR_Starter_State_IsDown)"`
+
+The `EventID="SET_STARTER1_HELD"` I believe is linked to a animation??? The code= is a logical test.
 
 **I am still a little unsure and need to get my head around this...**
 
