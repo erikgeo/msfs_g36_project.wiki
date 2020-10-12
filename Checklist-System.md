@@ -23,7 +23,7 @@ The file is split into sections - which are fixed by ASOBO (I think) these are l
 
 Within these steps your can create the pages we see in the checklist with: `<Page SubjectTT="PAGE NAME">` 
 
-Each checlist item is opened with `<Checkpoint Id="Name of Item">`
+Each checklist item is opened with `<Checkpoint Id="Name of Item">`
 
 You can force the camera system to move the view with `<ForceCamera name="Switches" />` As much as I can tell the camera name is using the `Title ="Pilot"` found in the cameras.cfg in \Official\OneStore\asobo-aircraft-bonanza-g36\SimObjects\Airplanes\Asobo_Bonanza_G36\cameras.cfg 
 
