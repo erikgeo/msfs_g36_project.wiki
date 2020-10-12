@@ -26,3 +26,6 @@
 ### TRIM
 * Trim Wheel - HANDLING_Wheel_ElevatorTrim // ELEVATOR TRIM INDICATOR // Position 16k
 * Trim Guage - HANDLING_Indicator_ElevatorTrim // ELEVATOR TRIM INDICATOR // Position 16k
+
+### BUS1
+* Bus 1 Volts - HTML:AS1000_PFD:Display // ELECTRICAL BATTERY BUS VOLTAGE:1 // volts
