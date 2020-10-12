@@ -101,7 +101,7 @@ A full example is:
 ---
 **To Do**
 
-* Understand what a L: and A: mean
+* Understand what a L: and A: and K: mean
 * Understand where XMLVars are set
 * Find a list of instrument ID's or where these are referenced
 
