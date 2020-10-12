@@ -79,7 +79,24 @@ Finally to highlight an instrument you use
 
 * `<Instrument Id="HTML:AS1000_PFD:Display" />`
 
-Is it worth us making a WIKI page for the instrument ID's???
+A full example is:
+
+    `<Checkpoint Id="PREFLIGHT_ELEVATOR_TRIM">`
+      `<ForceCamera name="Pedestal" />`
+      `<Clue name="Trim tabs should be set to 0 or Neutral" />`
+      `<CheckpointDesc SubjectTT="Trim Tabs" ExpectationTT="Neutral" />`
+      `<Test>`
+        `<TestValue>`
+          `<Operator OpType="EQUAL" Tolerance="500">`
+            `<Val SimVarName="ELEVATOR TRIM INDICATOR" Units="Position 16k" />`
+            `<Val Value="0" />`
+          `</Operator>`
+        `</TestValue>`
+        `<Instrument Id="HANDLING_Wheel_ElevatorTrim" />`
+        `<Instrument Id="HANDLING_Indicator_ElevatorTrim" />`
+        `<Action Copilot="True" Condition="TestValueFalse" Once="true" EventID="ELEVATOR_TRIM_SET" EventParam="0" />`
+      `</Test>`
+    `</Checkpoint>`
 
 ---
 **To Do**
