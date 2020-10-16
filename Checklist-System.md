@@ -103,12 +103,7 @@ A full example is:
 
 * Understand what a L: and A: and K: mean
 * Understand where XMLVars are set
+
+SOLVED!
 * Find a list of instrument ID's or where these are referenced
-
-
-
-
-
-
-
-
+* Instrument ID's are referenced in the SimObjects/Airplanes/Asobo_Bonanza_G36/model/Bonanza_g36_interior.xml. Each switch/instrument/guage needs to have the line `<PART_ID>NAMEOFPART</PART_ID>` added into the `<useTemplate>` section.
